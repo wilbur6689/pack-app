@@ -84,7 +84,7 @@ class _AppInitializerState extends State<AppInitializer> {
         
         // Create the default family member
         final member = FamilyMember(
-          name: 'Phillip Willis',
+          name: 'Phillip',
           color: '#2196F3',
         );
         await _hiveHelper.insertFamilyMember(member);
